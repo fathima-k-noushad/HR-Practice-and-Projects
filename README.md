@@ -1,7 +1,7 @@
 # HR Practice & Projects
 ### Turning HR Knowledge into Practical Insights
 
-Hi, I'm **Fathima K. Noushad** 👋
+Hi, I'm **Fathima K. Nowshad** 👋
 
 An HR professional with an MBA in Human Resources
 and previous HR experience in India, currently pursuing

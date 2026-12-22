@@ -3,10 +3,7 @@
 
 Hi, I'm **Fathima K. Nowshad** 👋
 
-An HR professional with an MBA in Human Resources
-and previous HR experience in India, currently pursuing
-Human Resources Management at Seneca Polytechnic,
-Canada.
+An HR professional with an MBA in Human Resources and a background in recruitment, employee onboarding, and HR operations in India. Currently pursuing Human Resources Management at Seneca Polytechnic, Canada, with a focus on expanding my HR knowledge and applying it to Canadian workplaces.
 
 This portfolio showcases my work in exploring HR
 practices, analysing workplace challenges, and

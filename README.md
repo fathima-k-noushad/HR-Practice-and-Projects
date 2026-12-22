@@ -3,31 +3,33 @@
 
 Hi, I'm **Fathima K. Noushad** 👋
 
-An HR professional with an MBA in Human Resources,
-previous HR experience in India, and continued
-professional development in Canada.
+An HR professional with an MBA in Human Resources
+and previous HR experience in India, currently pursuing
+Human Resources Management at Seneca Polytechnic,
+Canada.
 
-This portfolio showcases my work in analysing HR
-challenges, exploring workplace practices, and
+This portfolio showcases my work in exploring HR
+practices, analysing workplace challenges, and
 developing practical, people-focused solutions.
 
 ## 📂 Areas of Focus
 
-- 💼 **HR Operations & People Management**
-- 📊 **Compensation & Rewards**
-- 🤝 **Employee Relations & Workplace Policies**
-- 🎯 **Strategic Human Resource Management**
-- 📈 **HR Research & Analysis**
+- 💼 HR Operations & People Management
+- 📊 Compensation & Rewards
+- 🤝 Employee Relations & Workplace Policies
+- 🎯 Strategic Human Resource Management
+- 📈 HR Research & Analysis
 
 ## 💡 What You'll Find Here
 
-A collection of HR projects, case studies, and
-academic work connecting HR concepts with
-real-world workplace challenges.
+Selected HR projects, case studies, and academic work
+connecting HR knowledge with real-world workplace
+challenges.
 
 ## 🔗 Let's Connect
 
 **Fathima K. Noushad**  
 📍 Toronto, Canada  
 💼 HR Professional | MBA (HR)  
-🔗 LinkedIn: [Your LinkedIn Profile]
+🎓 HR Management | Seneca Polytechnic (Sep 2026 - Aug 2027)  
+🔗 LinkedIn: www.linkedin.com/in/fathima-kolathekkat-nowshad
